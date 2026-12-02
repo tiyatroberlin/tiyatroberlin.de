@@ -67,8 +67,8 @@
     - {date: 2026-06-13, time: "17:30", venue: ballhaus}
     - {date: 2026-12-12, time: "16:00", venue: ballhaus, eventim: 6b106dea91bd44c13dfd755f, lang_note: {tr: "Almanca", de: "auf Deutsch", en: "in German"}, price: {tr: "15 €", de: "15 €", en: "€15"}}
     - {date: 2026-12-13, time: "16:00", venue: ballhaus, eventim: 6b106e4691bd44c13dfd7565, lang_note: {tr: "Almanca", de: "auf Deutsch", en: "in German"}, price: {tr: "15 €", de: "15 €", en: "€15"}}
-    - {date: 2026-12-19, venue: ballhaus, eventim: 6b1073690221d4a008000938, lang_note: {tr: "Türkçe", de: "auf Türkisch", en: "in Turkish"}, price: {tr: "15 €", de: "15 €", en: "€15"}}
-    - {date: 2026-12-20, venue: ballhaus, eventim: 6b10738c91bd44c13dfd777c, lang_note: {tr: "Türkçe", de: "auf Türkisch", en: "in Turkish"}, price: {tr: "15 €", de: "15 €", en: "€15"}}
+    - {date: 2026-12-19, time: "16:00", venue: ballhaus, eventim: 6b1073690221d4a008000938, lang_note: {tr: "Türkçe", de: "auf Türkisch", en: "in Turkish"}, price: {tr: "15 €", de: "15 €", en: "€15"}}
+    - {date: 2026-12-20, time: "16:00", venue: ballhaus, eventim: 6b10738c91bd44c13dfd777c, lang_note: {tr: "Türkçe", de: "auf Türkisch", en: "in Turkish"}, price: {tr: "15 €", de: "15 €", en: "€15"}}
 
 - slug: the-monologue-box
   title: The Monologue Box
