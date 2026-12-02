@@ -134,6 +134,7 @@ roles:
   dramaturgy:  [Dramaturji, Dramaturgie, Dramaturgy]
   advice: ["Proje danışmanı", "Beratung", "Artistic advisor"]
   coordination: ["Proje koordinasyonu", "Produktionsleitung", "Production management"]
+  techdir: ["Teknik yönetim", "Technische Leitung", "Technical direction"]
   assistant:   [Proje asistanı, Projektassistenz, Project assistant]
   assistdir:   [Yönetmen yardımcısı, Regieassistenz, Assistant director]
   sound:       [Ses tasarımı, Sounddesign, Sound design]

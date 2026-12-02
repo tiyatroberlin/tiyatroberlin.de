@@ -5,7 +5,7 @@ permalink: "/en/works/{{ w.slug }}/"
 layout: base.njk
 section: works
 eleventyComputed:
-  title: "{{ w.title }}"
+  title: "{{ w.title | t(lang) }}"
   description: "{{ (w.text[lang] if w.text else '') | firstSentence }}"
   alt: {tr: "/tr/oyunlar/{{ w.slug }}/", de: "/de/stuecke/{{ w.slug }}/", en: "/en/works/{{ w.slug }}/"}
 ---

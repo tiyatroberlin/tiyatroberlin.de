@@ -15,7 +15,7 @@ eleventyExcludeFromCollections: true
       <select name="gosteri" id="r-gosteri" required>
         <option value="">Seç · Auswählen</option>
         {%- for s in graph.program %}{% if s.reserve %}
-        <option value="{{ s.work }}|{{ s.date }}" data-label="{{ s.title }} · {{ s.date | dmy }} · {{ s.time }} · {{ graph.venues[s.venue].name }}">{{ s.title }} · {{ s.date | dmy }} {{ s.date | weekday(L) }} · {{ s.time }} · {{ graph.venues[s.venue].name }}</option>
+        <option value="{{ s.work }}|{{ s.date }}" data-label="{{ s.title | t(lang) }} · {{ s.date | dmy }}{% if s.time %} · {{ s.time }}{% endif %} · {{ graph.venues[s.venue].name }}">{{ s.title | t(lang) }} · {% if s.lang_note %}{{ s.lang_note | t("tr") }} · {% endif %}{{ s.date | dmy }} {{ s.date | weekday(L) }}{% if s.time %} · {{ s.time }}{% endif %} · {{ graph.venues[s.venue].name }}</option>
         {%- endif %}{% endfor %}
       </select></label>
     <label>Ad soyad<span class="de" lang="de">Name</span>

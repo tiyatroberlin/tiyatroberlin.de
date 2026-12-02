@@ -31,32 +31,44 @@
     - {date: 2026-12-17, time: "20:00", venue: moda-bar, eventim: 6b105d2f91bd44c13dfd73f2, reserve: true, price: {tr: "20 €", de: "20 €", en: "€20"}}
 
 - slug: zwei-staedte-ein-koerper
-  title: Zwei Städte, Ein Körper
-  image: oyun/zwei-staedte.jpg
+  title: {tr: "İki Şehir, Bir Beden", de: "Zwei Städte, Ein Körper", en: "Two Cities, One Body"}
+  image: oyun/iki-sehir.jpg
   poster: oyun/zwei-staedte.jpg
   year: 2026
   form: {tr: "Mekâna özgü kulaklıklı yürüyüş", de: "Ortsspezifischer Audiowalk", en: "Site-specific audio walk"}
-  info: {tr: "Proud Haram Festivali 2026 programında. Almanca.", de: "Im Rahmen des Proud Haram Festivals 2026. Auf Deutsch.", en: "Part of Proud Haram Festival 2026. In German."}
+  info: {tr: "Yaklaşık 45 dakikalık bir yürüyüş; başlangıç ve bitiş noktası aynı. Yürüyüş açık havada ve her hava koşulunda gerçekleşir: hava koşullarına uygun giyinmeniz, rahat bir ayakkabı ve yağmur ihtimaline karşı şemsiye önerilir. Kulaklık verilir; kendi kulaklığını kullanmak isteyenlerin kablolu kulaklık getirmesi gerekir. Yol, trafiğe açık sokaklardan ve ışıklı geçitlerden geçer; her katılımcı trafiğe kendisi dikkat eder. Rota tekerlekli sandalyeye uygun değildir. Almanca ve Türkçe gösterimler ayrı günlerdedir. İlk gösterim: Proud Haram Festivali 2026.", de: "Etwa 45 Minuten zu Fuß; Start und Ziel sind gleich. Der Walk findet draußen und bei jedem Wetter statt: Wetterfeste Kleidung, bequeme Schuhe und bei Regen ein Schirm werden empfohlen. Kopfhörer werden gestellt; wer eigene Kopfhörer nutzen möchte, bringt bitte kabelgebundene mit. Der Weg führt über öffentliche Straßen und Ampelkreuzungen; alle Teilnehmenden achten selbst auf den Verkehr. Die Strecke ist nicht rollstuhlgerecht. Die deutsche und die türkische Fassung laufen an verschiedenen Tagen. Uraufführung beim Proud Haram Festival 2026.", en: "About 45 minutes on foot; the walk starts and ends at the same place. It takes place outdoors and in all weather: weatherproof clothing, comfortable shoes and, in case of rain, an umbrella are recommended. Headphones are provided; if you prefer your own, please bring wired ones. The route follows public streets and signalled crossings; participants watch the traffic themselves. The route is not wheelchair accessible. The German and Turkish versions run on separate days. First shown at Proud Haram Festival 2026."}
   text:
     tr: |
-      Zwei Städte, Ein Körper, Wedding'deki Ballhaus Prinzenallee'den yola çıkan ve seyircinin kulaklıktaki seslere eşlik ederek yürüdüğü mekâna özgü bir kulaklıklı yürüyüş. İstanbul'da yürümek gergin ve tetikte bir eylem olarak hatırlanırken Berlin, özgürlüğün kendiliğinden varsayıldığı, rahat ama steril bir alan olarak beliriyor.
+      Salondan çıkıp sokağa adım atmaya hazır mısınız? Bu oyunda bir kulaklık, bir ses ve Wedding var. Oyuncu yok; şehre tanıklık eden, yürüyenin kendisi.
 
-      Yürüyüş, elinde Fiktionsbescheinigung'la kulüp kuyruklarında bekleyen bir göçmenin izini sürüyor. Onun bakışından Berlin'in sunduğu cool ve hazır queer konfor sorgulanıyor, evini yanında taşıyan insanların yalnızlığına kulak veriliyor.
+      Oyun, bir göç hikâyesi üzerinden güvende olmanın bedelini irdeliyor. İstanbul'da yürümek tetikte olmayı gerektirir; Berlin'de özgürlük baştan verilmiş sayılır. İki yürüme biçimi yan yana geliyor ve baskının ortasında kurulan bağların, konforun içinde nasıl bir boşluğa dönüşebildiği soruluyor. Geçici belgeler, bekleme salonları ve kulüp kuyrukları üzerinden Berlin'in hazır kuir konforuna, görünür olmakla silinmek arasındaki çizgiye bakılıyor.
+
+      Seyirci, kulaklıktaki sesi dinleyerek Wedding sokaklarında yürüyor. Trafik ışıkları, tramvayın sesi, kanal kıyısı ve semtin göçle yoğrulmuş geçmişi anlatının malzemesi oluyor. Hikâyeyi yürüyenin kendi bedeni taşıyor; şehir, dinlenen sesle birlikte başka türlü görünmeye başlıyor.
     de: |
-      Zwei Städte, Ein Körper ist ein ortsspezifischer Audiowalk, der am Ballhaus Prinzenallee im Wedding beginnt und das Publikum mit Stimmen im Kopfhörer durch die Straßen führt. Gehen in Istanbul erscheint als angespannter, wachsamer Akt, Berlin dagegen als bequemer, aber steriler Raum, in dem Freiheit als selbstverständlich gilt.
+      Bereit, den Saal zu verlassen und auf die Straße zu gehen? In diesem Stück gibt es Kopfhörer, eine Stimme und den Wedding. Auf der Bühne steht niemand. Wer geht, bezeugt die Stadt selbst.
 
-      Der Walk folgt einem Migranten, der mit einer Fiktionsbescheinigung in den Schlangen vor Clubs wartet. Aus seiner Perspektive wird der coole, vorgefertigte queere Komfort Berlins hinterfragt und die Einsamkeit derer hörbar, die ihr Zuhause mit sich tragen.
+      Das Stück fragt anhand einer Migrationsgeschichte, was Sicherheit kostet. In Istanbul heißt Gehen, wachsam zu sein. In Berlin gilt Freiheit als selbstverständlich. Beide Arten zu gehen treffen aufeinander: Was wird aus Bindungen, die mitten im Druck entstanden sind, wenn plötzlich Komfort herrscht? Über befristete Papiere, Wartesäle und Clubschlangen blickt der Walk auf den fertigen queeren Komfort Berlins und auf die Linie zwischen Sichtbarsein und Verschwinden.
+
+      Das Publikum geht mit der Stimme im Kopfhörer durch die Straßen im Wedding. Ampeln, das Geräusch der Tram, das Ufer der Panke und die von Migration geprägte Geschichte des Viertels werden zum Material der Erzählung. Die Geschichte trägt der eigene Körper. Mit der Stimme im Ohr sieht die Stadt anders aus.
     en: |
-      Zwei Städte, Ein Körper (Two Cities, One Body) is a site-specific audio walk that starts at Ballhaus Prinzenallee in Wedding and leads the audience through the streets with voices in their headphones. Walking in Istanbul is remembered as a tense, watchful act, while Berlin appears as a comfortable yet sterile space where freedom is taken for granted.
+      Ready to leave the auditorium and step out into the street? This piece has a pair of headphones, a voice and Wedding. There is no one on stage. Whoever walks becomes the witness of the city.
 
-      The walk follows a migrant waiting in club queues with a Fiktionsbescheinigung. Through his eyes it questions the cool, ready-made queer comfort Berlin offers, and listens to the loneliness of those who carry their home with them.
+      Through a story of migration, the piece asks what safety costs. In Istanbul, walking means staying alert. In Berlin, freedom is taken for granted. The two ways of walking meet: what becomes of bonds formed under pressure once comfort sets in? Through temporary papers, waiting rooms and club queues, the walk looks at Berlin's ready-made queer comfort and at the line between being visible and disappearing.
+
+      The audience walks through the streets of Wedding with the voice in their headphones. Traffic lights, the sound of the tram, the bank of the Panke and the neighbourhood's history of migration become the material of the narrative. The story is carried by the walker's own body. With the voice in your ears, the city looks different.
   credits:
     - [textconceptdir, egemen-kalyon]
     - [dramaturgy, nesrin-karadag]
     - [sound, yigit-tanel-kackaya]
+    - [coordination, ufuk-tan-altunkaya]
+    - [techdir, ela-tekgul]
   shows:
     - {date: 2026-06-12, time: "18:00", venue: ballhaus, premiere: true}
     - {date: 2026-06-13, time: "17:30", venue: ballhaus}
+    - {date: 2026-12-12, time: "16:00", venue: ballhaus, eventim: 6b106dea91bd44c13dfd755f, lang_note: {tr: "Almanca", de: "auf Deutsch", en: "in German"}, price: {tr: "15 €", de: "15 €", en: "€15"}}
+    - {date: 2026-12-13, time: "16:00", venue: ballhaus, eventim: 6b106e4691bd44c13dfd7565, lang_note: {tr: "Almanca", de: "auf Deutsch", en: "in German"}, price: {tr: "15 €", de: "15 €", en: "€15"}}
+    - {date: 2026-12-19, venue: ballhaus, eventim: 6b1073690221d4a008000938, lang_note: {tr: "Türkçe", de: "auf Türkisch", en: "in Turkish"}, price: {tr: "15 €", de: "15 €", en: "€15"}}
+    - {date: 2026-12-20, venue: ballhaus, eventim: 6b10738c91bd44c13dfd777c, lang_note: {tr: "Türkçe", de: "auf Türkisch", en: "in Turkish"}, price: {tr: "15 €", de: "15 €", en: "€15"}}
 
 - slug: the-monologue-box
   title: The Monologue Box

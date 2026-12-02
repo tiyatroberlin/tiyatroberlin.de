@@ -33,7 +33,7 @@ const node=g.append('g').selectAll('a').data(data.nodes).join('a')
   .attr('href',d=>base+(d.type==='work'?sec.works:sec.people)+'/'+d.slug+'/');
 node.append('circle').attr('r',d=>d.type==='work'?9:3+Math.sqrt(d.n)*2.2)
   .attr('fill',d=>d.type==='work'?'#e32b2b':'#1e1e1e');
-node.append('text').text(d=>d.label).attr('x',d=>d.type==='work'?13:8).attr('y',4)
+node.append('text').text(d=>(d.label&&typeof d.label==='object')?(d.label[{{ lang | json | safe }}]||d.label.tr):d.label).attr('x',d=>d.type==='work'?13:8).attr('y',4)
   .attr('font-size',d=>d.type==='work'?15:11.5).attr('font-weight',d=>d.type==='work'?700:400)
   .attr('fill','#1e1e1e').attr('paint-order','stroke').attr('stroke','#fff').attr('stroke-width',3);
 node.on('mouseenter',(e,d)=>{const nb=new Set([d.id]);data.links.forEach(l=>{if(l.source.id===d.id)nb.add(l.target.id);if(l.target.id===d.id)nb.add(l.source.id)});

@@ -30,7 +30,7 @@
 {% if v.works | length %}
 <section class="section"><div class="wrap">
   <div class="section-head"><h2>{{ L.here_works }}<span class="pt">.</span></h2></div>
-  <ul class="venue-works">{% for w in v.works %}<li><a href="{{ ('/' + lang + '/' + S.works[lang] + '/' + w.slug + '/') | url }}">{{ w.title }}<span class="pt">.</span></a> <span class="soon-form">{{ w.year }}</span></li>{% endfor %}</ul>
+  <ul class="venue-works">{% for w in v.works %}<li><a href="{{ ('/' + lang + '/' + S.works[lang] + '/' + w.slug + '/') | url }}">{{ w.title | t(lang) }}<span class="pt">.</span></a> <span class="soon-form">{{ w.year }}</span></li>{% endfor %}</ul>
 </div></section>
 {% endif %}
 <script>
