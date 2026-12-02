@@ -31,7 +31,7 @@
     - {date: 2026-12-17, time: "20:00", venue: moda-bar, eventim: 6b105d2f91bd44c13dfd73f2, reserve: true, price: {tr: "20 €", de: "20 €", en: "€20"}}
 
 - slug: zwei-staedte-ein-koerper
-  title: {tr: "İki Şehir, Bir Beden", de: "Zwei Städte, Ein Körper", en: "Two Cities, One Body"}
+  title: {tr: "İki Şehir, Tek Beden", de: "Zwei Städte, Ein Körper", en: "Two Cities, One Body"}
   image: oyun/iki-sehir.jpg
   card: oyun/iki-sehir.jpg
   poster: oyun/zwei-staedte.jpg
