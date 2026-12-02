@@ -33,6 +33,7 @@
 - slug: zwei-staedte-ein-koerper
   title: {tr: "İki Şehir, Bir Beden", de: "Zwei Städte, Ein Körper", en: "Two Cities, One Body"}
   image: oyun/iki-sehir.jpg
+  card: oyun/iki-sehir.jpg
   poster: oyun/zwei-staedte.jpg
   year: 2026
   form: {tr: "Mekâna özgü kulaklıklı yürüyüş", de: "Ortsspezifischer Audiowalk", en: "Site-specific audio walk"}
