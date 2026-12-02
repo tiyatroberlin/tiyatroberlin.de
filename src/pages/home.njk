@@ -16,7 +16,7 @@ eleventyComputed:
   <div class="wrap">
     <div class="lead-text">
       <p class="lead-when"><span class="dot" aria-hidden="true"></span>{{ L.next }}: {% if lang == "tr" %}{{ nxt.date | longDate(L, lang) }} {{ nxt.date | weekday(L) }}{% if nxt.time %}, {{ nxt.time }}{% endif %}{% elif lang == "de" %}{{ nxt.date | weekday(L) }}, {{ nxt.date | longDate(L, lang) }}{% if nxt.time %}, {{ nxt.time }} Uhr{% endif %}{% else %}{{ nxt.date | weekday(L) }} {{ nxt.date | longDate(L, lang) }}{% if nxt.time %}, {{ nxt.time }}{% endif %}{% endif %}</p>
-      <h1 class="lead-title">{% if nw %}<a href="{{ ('/' + lang + '/' + S.works[lang] + '/' + nw.slug + '/') | url }}">{{ nxt.title | t(lang) }}{% if nxt.lang_note %} ({{ nxt.lang_note | t(lang) }}){% endif %}<span class="pt">.</span></a>{% else %}{{ nxt.title | t(lang) }}{% if nxt.lang_note %} ({{ nxt.lang_note | t(lang) }}){% endif %}<span class="pt">.</span>{% endif %}</h1>
+      <h1 class="lead-title">{% if nw %}<a href="{{ ('/' + lang + '/' + S.works[lang] + '/' + nw.slug + '/') | url }}">{{ nxt.title | t(lang) }}<span class="pt">.</span>{% if nxt.lang_note %} <span class="show-lang">({{ nxt.lang_note | t(lang) }})</span>{% endif %}</a>{% else %}{{ nxt.title | t(lang) }}<span class="pt">.</span>{% if nxt.lang_note %} <span class="show-lang">({{ nxt.lang_note | t(lang) }})</span>{% endif %}{% endif %}</h1>
       {% if nw and nw.quote %}<p class="lead-hook it">{{ nw.hook | t(lang) }}</p>{% endif %}
       <dl class="lead-meta">
         <dt>{{ L.where }}</dt><dd>{% set lv = graph.venues[nxt.venue] %}{% if lv.address %}<a class="vlink" href="{{ nxt.venue | venueHref(lang) }}">{{ lv.name }}</a>{% else %}{{ lv.name }}{% endif %}, {{ graph.venues[nxt.venue].district }}</dd>
